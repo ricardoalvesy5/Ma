@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Para o Alisson 💖</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe Script', cursive;
+      overflow: hidden;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 60px;
+      color: red;
+      margin-top: 50px;
+      text-shadow: 0 0 20px red;
+    }
+
+    .linha-do-tempo {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 24px;
+      color: #ffcccc;
+    }
+
+    .mensagem-fofa {
+      text-align: center;
+      margin: 40px;
+      font-size: 22px;
+      color: #ff9999;
+    }
+
+    .botao-coracao {
+      display: block;
+      margin: 30px auto;
+      font-size: 50px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    #mensagem {
+      display: none;
+      text-align: center;
+      font-size: 28px;
+      color: red;
+      margin-top: 20px;
+      text-shadow: 0 0 10px red;
+    }
+
+    .coracao {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: red;
+      transform: rotate(45deg);
+      animation: flutuar 10s linear infinite;
+    }
+
+    .coracao::before,
+    .coracao::after {
+      content: "";
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: red;
+      border-radius: 50%;
+    }
+
+    .coracao::before {
+      top: -15px;
+      left: 0;
+    }
+
+    .coracao::after {
+      left: -15px;
+      top: 0;
+    }
+
+    @keyframes flutuar {
+      0% { top: 100vh; opacity: 0; }
+      100% { top: -10vh; opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>❤️ Alisson ❤️</h1>
+
+  <div class="linha-do-tempo">
+    <p>22 de agosto de 2025 — O dia em que tudo começou 💫</p>
+  </div>
+
+  <div class="mensagem-fofa">
+    <p>Você é meu universo em forma de gente. Cada batida do meu coração diz: Alisson, eu te amo mais do que ontem e menos do que amanhã. 🌌❤️</p>
+  </div>
+
+  <button class="botao-coracao" onclick="mostrarMensagem()">❤️</button>
+  <div id="mensagem">Amo vc meu princeso 💘</div>
+
+  <!-- Música de fundo: I Wanna Be Yours -->
+  <div style="display:none;">
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/fukGbiPuBjU?autoplay=1&loop=1&playlist=fukGbiPuBjU" frameborder="0" allow="autoplay"></iframe>
+  </div>
+
+  <!-- Corações flutuantes -->
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").style.display = "block";
+    }
+
+    for (let i = 0; i < 30; i++) {
+      let coracao = document.createElement("div");
+      coracao.className = "coracao";
+      coracao.style.left = Math.random() * 100 + "vw";
+      coracao.style.animationDuration = (5 + Math.random() * 5) + "s";
+      document.body.appendChild(coracao);
+    }
+  </script>
+</body>
+</html>
